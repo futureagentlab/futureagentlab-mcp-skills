@@ -1,0 +1,13 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.futureagentlab/seo-geo-diagnostics",
+  "version": "2.0.0",
+  "description": "FutureAgent Lab technical SEO, GEO & AI search readiness, RFC 9309 robots.txt, XML sitemap, internal link, and WebMCP diagnostic suite.",
+  "websiteUrl": "https://futureagentlab.com/",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://futureagentlab.com/api/scan/"
+    }
+  ]
+}
